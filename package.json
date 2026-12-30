@@ -32,7 +32,7 @@
     "leaflet": "^1.9.4",
     "leaflet-defaulticon-compatibility": "^0.1.2",
     "lucide-react": "^0.474.0",
-    "next": "15.1.6",
+    "next": "15.5.28",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-leaflet": "^5.0.0",
@@ -48,7 +48,7 @@
     "@types/react-dom": "^19",
     "cursor-tools": "latest",
     "eslint": "^9",
-    "eslint-config-next": "15.1.6",
+    "eslint-config-next": "15.5.28",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
